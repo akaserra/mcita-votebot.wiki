@@ -1,4 +1,4 @@
-Il comando `addstaffer` serve per aggiungere alla lista degli utenti o un utente.
+Il comando `addstaffer` serve per aggiungere alla lista degli staffers o un staffer.
 
 ### Sintassi
 
@@ -26,8 +26,8 @@ Se invece vorresti dare l'accesso a solamente un ruolo, sostituisci quella strin
 
 ![image](https://github.com/akaserra/mcita-votebot/assets/105589680/dd495d40-386f-4957-8362-1e4515f06c7d)
 
-Il messaggio soprastante verrà inviato nel caso l'utente sia già presente nella lista.
+Il messaggio soprastante verrà inviato nel caso uno staffer sia già presente nella lista.
 
 ![image](https://github.com/akaserra/mcita-votebot/assets/105589680/f992fccc-12eb-4f3a-b75f-dbe5383ecaa2)
 
-Il messaggio soprastante verrà inviato nel caso l'utente venga aggiunto con successo alla lista.
+Il messaggio soprastante verrà inviato nel caso uno staffer venga aggiunto con successo alla lista.
