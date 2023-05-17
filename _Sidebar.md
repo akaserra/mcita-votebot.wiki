@@ -1,0 +1,1 @@
+* [Init](https://github.com/akaserra/mcita-votebot/wiki/Init)
