@@ -66,4 +66,13 @@ Anche qui dovrete mettere il nome del file .yaml dove verranno registrati i nomi
 
 Qui dovrete inserire l'ora ed il minuto in vuoi che venga inviato il messaggio. Il messaggio, normalmente, verrà inviato una volta al giorno ma se riavvii il bot dopo l'ora prestabilita, il bot rimanderà il messaggio.
 
-**‼️Dopo il nome lasciare l'estensione ovvero .yaml‼️**
+**‼️minecraft-italia.net resetta i voti dopo le 00:00, perciò inserisci un orario che venga prima di questo‼️**
+
+## REMINDER MESSAGE
+
+Il reminder message è il messaggio che verrà inviato dal bot all'orario prestabilito con la lista degli username non votanti. 
+Consiglio di lasciare lo _\n_ per rendere il messaggio più leggibile.
+
+![image](https://github.com/akaserra/mcita-votebot/assets/105589680/34ba9faa-e4fc-4920-bdb4-666cbedd9606)
+
+Il numero 22 rappresenta il numero delle volte in cui l'utente non ha non votato il server. Potrai modificare i messaggi all'interno della funzione `controllo_auto`
