@@ -1,4 +1,4 @@
-Il comando `rmvstaffer` serve per rimuovere dalla lista degli utenti o un utente.
+Il comando `rmvstaffer` serve per rimuovere dalla lista degli staffers o un staffer.
 
 ### Sintassi
 
@@ -26,8 +26,8 @@ Se invece vorresti dare l'accesso a solamente un ruolo, sostituisci quella strin
 
 ![image](https://github.com/akaserra/mcita-votebot/assets/105589680/2e88d4d1-6283-4722-ab90-c8e604838d18)
 
-Il messaggio soprastante verrà inviato nel caso l'utente venga rimosso con successo dalla lista.
+Il messaggio soprastante verrà inviato nel caso lo staffer venga rimosso con successo dalla lista.
 
 ![image](https://github.com/akaserra/mcita-votebot/assets/105589680/393c0ff9-9191-4684-999c-ba0313240caf)
 
-Il messaggio soprastante verrà inviato nel caso l'utente non esista nella lista perciò non puoi essere rimosso.
+Il messaggio soprastante verrà inviato nel caso lo staffer non esista nella lista perciò non può essere rimosso.
