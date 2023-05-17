@@ -1,0 +1,1 @@
+In questa pagina ti verrà spiegato come compilare le variabili.
