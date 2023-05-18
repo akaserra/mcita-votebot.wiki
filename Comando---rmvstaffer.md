@@ -1,4 +1,4 @@
-Il comando `rmvstaffer` serve per rimuovere dalla lista degli staffers o un staffer.
+Il comando `rmvstaffer` serve per rimuovere dalla lista dei staffers o un staffer.
 
 ### Sintassi
 
