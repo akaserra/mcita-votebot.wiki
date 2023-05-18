@@ -1,4 +1,4 @@
-Il comando `addstaffer` serve per aggiungere alla lista degli staffers o un staffer.
+Il comando `addstaffer` serve per aggiungere alla lista dei staffers o un staffer.
 
 **Per far sì che le aggiunte abbiano effetto, è necessario riavviare il bot**
 
